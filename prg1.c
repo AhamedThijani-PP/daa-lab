@@ -1,3 +1,5 @@
+//Binary
+
 #include <stdio.h>
 int main() {
     int n, i, key, low, high, mid;
@@ -21,6 +23,8 @@ int main() {
     printf("Element not found\n");
     return 0;
 }
+
+//Quicksort
 
 #include <stdio.h>
 void quicksort(int a[], int low, int high) {
@@ -49,6 +53,8 @@ int main() {
     for(i=0;i<n;i++) printf("%d ",a[i]);
     return 0;
 }
+
+//strassen
 
 #include <stdio.h>
 int main() {
@@ -80,6 +86,8 @@ int main() {
     return 0;
 }
 
+//prims
+
 #include <stdio.h>
 #define INF 999
 int main() {
@@ -108,6 +116,8 @@ int main() {
     printf("Minimum cost = %d\n",total);
     return 0;
 }
+
+//kruskal
 
 #include <stdio.h>
 int find(int parent[], int i) {
@@ -144,6 +154,8 @@ int main() {
     return 0;
 }
 
+//allpair
+
 #include <stdio.h>
 #define INF 999
 int main() {
@@ -170,6 +182,8 @@ int main() {
     }
     return 0;
 }
+
+//nqueen
 
 #include <stdio.h>
 int board[10], n;
@@ -202,6 +216,8 @@ int main(){
     return 0;
 }
 
+//heap
+
 #include <stdio.h>
 void heapify(int a[], int n, int i) {
     int largest=i, l=2*i+1, r=2*i+2;
@@ -231,6 +247,8 @@ int main(){
     for(int i=0;i<n;i++) printf("%d ",a[i]);
     return 0;
 }
+
+//tsp
 
 #include <stdio.h>
 #define INF 999
@@ -264,6 +282,8 @@ int main(){
     tsp(0);
     return 0;
 }
+
+//knapsack
 
 #include <stdio.h>
 void knapsack(int n, float w[], float p[], float cap){
